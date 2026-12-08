@@ -56,7 +56,7 @@ dsh plugin --profile web add dsh-memory-constraint
 
 ```
 会话绑定记忆
-   │  agent/pre-step（每一步请求前）
+   │  agent/pre-step（每一步请求前检查）
    ▼
 计算内容哈希 → 与上下文中已有注入比对
    │  相同：跳过
