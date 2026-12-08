@@ -3,7 +3,7 @@
 > DSH 侧边栏记忆管理器：编辑全局与各工作区的 `AGENTS.md`，并把长期记忆绑定到会话、按会话注入。
 > A DSH sidebar panel for `AGENTS.md` and per-conversation long-term memories.
 
-**Windows only** · DSH `>=0.2.2-rc.5` · MIT
+**Windows / macOS / Linux** · DSH `>=0.2.2-rc.5` · MIT
 
 ---
 
@@ -86,9 +86,9 @@ dsh plugin --profile web add dsh-memory-constraint
 
 ## 兼容性与限制
 
-- **仅 Windows**：工作区路径还原与文件管理器定位依赖 Windows 路径与 `explorer.exe`。
+- **跨平台**：Windows / macOS / Linux 均可安装；工作区路径还原已兼容 Windows 盘符与 POSIX 路径。
 - 插件 HTTP 路由没有 DSH 鉴权，只接受同源/本机回环请求（Host、Origin、Sec-Fetch-Site 三重校验）；同机其他网页无法调用。
-- 定位文件会调用系统文件管理器（`explorer.exe /select`）。
+- 定位文件会调用系统文件管理器：Windows 用 `explorer.exe /select`，macOS 用 `open -R`，Linux 用 `xdg-open`。
 - DSH 大版本升级后请重开面板验证：面板出现、工作区列表非空、保存生效、记忆注入正常。
 - 会话标题读取自 DSH 的 `sessionQuery` 服务；无标题会话不显示，与 DSH 左栏保持一致。
 

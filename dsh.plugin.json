@@ -1,9 +1,9 @@
 {
   "id": "dsh-external/dsh-memory-constraint",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "icon": "./icon.svg",
   "main": "./lib/index.js",
-  "description": "Memory Constraint: edit global and per-workspace AGENTS.md, and bind long-term memories to conversations injected per session from a DSH sidebar panel. Windows only.",
+  "description": "Memory Constraint: edit global and per-workspace AGENTS.md, and bind long-term memories to conversations injected per session from a DSH sidebar panel.",
   "contributes": {
     "tools": [],
     "skills": []

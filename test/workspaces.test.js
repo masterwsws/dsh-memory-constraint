@@ -4,10 +4,10 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import test from 'node:test'
 
-import { decodeSessionDir, scanSessionDirs, sessionsRoot } from '../lib/workspaces.js'
+import { decodeSessionDir, encodeSessionDir, scanSessionDirs, sessionsRoot } from '../lib/workspaces.js'
 
 function encode(absPath) {
-  return `--${absPath.replace(/^([A-Za-z]):/, '$1').replace(/\\/g, '-')}--`
+  return encodeSessionDir(absPath)
 }
 
 test('真实 session 目录还原后路径必须存在', (t) => {
@@ -43,6 +43,24 @@ test('路径不存在的编码返回 null，不猜路径', () => {
   assert.equal(decodeSessionDir('--Z-Nowhere--'), null)
   assert.equal(decodeSessionDir('--C-'), null)
   assert.equal(decodeSessionDir('garbage'), null)
+})
+
+test('POSIX 路径编码与解码', (t) => {
+  if (process.platform === 'win32') {
+    t.skip('Windows 上跳过 POSIX 分支')
+    return
+  }
+  const base = mkdtempSync(join(tmpdir(), 'memscope-posix-'))
+  const nested = join(base, 'work', 'my-project')
+  mkdirSync(nested, { recursive: true })
+  try {
+    const dirName = encodeSessionDir(nested)
+    assert.equal(dirName, `--${nested.replace(/^\/+/, '').replace(/\//g, '-')}--`)
+    assert.equal(decodeSessionDir(dirName), nested)
+    assert.equal(decodeSessionDir('--no-such-home-user-xyz--'), null)
+  } finally {
+    rmSync(base, { recursive: true, force: true })
+  }
 })
 
 test('扫描结果按 mtime 降序且字段齐全', () => {
