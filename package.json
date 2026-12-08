@@ -1,0 +1,66 @@
+{
+  "name": "dsh-memory-constraint",
+  "version": "0.4.0",
+  "description": "Memory Constraint: edit global and per-workspace AGENTS.md, and bind long-term memories to conversations injected per session from a DSH sidebar panel. Windows only.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "dsh.plugin.json",
+    "locale",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "agents-md",
+    "memory"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ],
+      "platform": "web"
+    }
+  },
+  "author": {
+    "name": "masterwsws",
+    "email": "913649118@qq.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/masterwsws/dsh-memory-constraint.git"
+  },
+  "homepage": "https://github.com/masterwsws/dsh-memory-constraint#readme",
+  "bugs": {
+    "url": "https://github.com/masterwsws/dsh-memory-constraint/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5",
+    "node": ">=20"
+  },
+  "os": [
+    "win32"
+  ]
+}

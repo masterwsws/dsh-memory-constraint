@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Memory Constraint",
+    "description": "Edits global and per-workspace AGENTS.md and binds long-term memories to conversations, injected per session from a DSH sidebar panel. Windows only; its HTTP routes have no DSH access check and accept same-origin requests only; it opens the system file manager to reveal files."
+  }
+}

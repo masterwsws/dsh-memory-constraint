@@ -1,0 +1,11 @@
+node_modules/
+.ref*/
+.ref-*/
+*.log
+*.bak
+*.bak-*
+.DS_Store
+tmp/
+.out/
+coverage/
+dist/
