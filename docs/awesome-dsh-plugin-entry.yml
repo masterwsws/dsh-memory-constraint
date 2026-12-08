@@ -1,12 +1,13 @@
 # awesome-dsh-plugin 收录条目草稿
 # 用法：把本文件内容作为 data/plugins/<owner>__dsh-memory-constraint.yml
 #      提交到 https://github.com/awesome-dsh-plugin/awesome-dsh-plugin 的 PR 中。
-# 把 masterwsws 换成你的 GitHub 用户名/组织名。
+# 已提交到 fork 分支 add-dsh-memory-constraint（提交 f45e3a4），等待 PR。
 
 url: https://github.com/masterwsws/dsh-memory-constraint
-name: dsh-memory-constraint
-category: Memory
+name: masterwsws/dsh-memory-constraint
+category: memory
 icon: https://raw.githubusercontent.com/masterwsws/dsh-memory-constraint/main/assets/icon-180.png
+tarball: https://github.com/masterwsws/dsh-memory-constraint/releases/download/v0.4.1/dsh-memory-constraint-0.4.1.tgz
 description:
-  en: "DSH sidebar memory panel: edit global and per-workspace AGENTS.md, bind reusable long-term memories to conversations, and inject them per session with hash-deduped replacement. Windows only; its HTTP routes have no DSH access check, but they accept same-origin loopback requests only."
-  zh: "DSH 侧边栏记忆约束面板：编辑全局与各工作区 AGENTS.md，把长期记忆绑定到会话并按会话注入（哈希去重、整体替换）；支持记忆库复用、指令级/对话级、按会话决定是否注入子代理。仅 Windows；HTTP 路由无 DSH 鉴权，但只接受同源本机回环请求。"
+  en: "Memory constraint panel for DeepSeek Harness: edit global and per-workspace AGENTS.md, keep a reusable memory library, bind memories to conversations, a workspace or global, and inject them into each session step with per-conversation switches, deduplication and subagent opt-in. Works on Windows, macOS and Linux."
+  zh: "DeepSeek Harness 的记忆约束面板：编辑全局与各工作区的 AGENTS.md，维护可复用的记忆库，把记忆绑定到会话、工作区或全局，并在每一步注入当前会话，支持按会话开关、去重与子代理可选。支持 Windows、macOS 和 Linux。"

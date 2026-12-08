@@ -86,7 +86,7 @@ dsh plugin --profile web add dsh-memory-constraint
 
 ## 兼容性与限制
 
-- **跨平台**：Windows / macOS / Linux 均可安装；工作区路径还原已兼容 Windows 盘符与 POSIX 路径。
+- **跨平台**：Windows / macOS / Linux 均可安装；纯 JavaScript，不区分 x86 / x64 / arm64。Windows 已实测，macOS / Linux 按 DSH 的跨平台路径规则实现（尚未在真机上验证）。
 - 插件 HTTP 路由没有 DSH 鉴权，只接受同源/本机回环请求（Host、Origin、Sec-Fetch-Site 三重校验）；同机其他网页无法调用。
 - 定位文件会调用系统文件管理器：Windows 用 `explorer.exe /select`，macOS 用 `open -R`，Linux 用 `xdg-open`。
 - DSH 大版本升级后请重开面板验证：面板出现、工作区列表非空、保存生效、记忆注入正常。
