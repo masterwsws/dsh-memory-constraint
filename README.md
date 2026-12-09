@@ -5,6 +5,27 @@
 
 **Windows / macOS / Linux** · DSH `>=0.2.2-rc.5` · MIT
 
+[![Star History Chart](https://api.star-history.com/svg?repos=masterwsws/dsh-memory-constraint&type=Date)](https://star-history.com/#masterwsws/dsh-memory-constraint&Date)
+
+---
+
+<div align="center">
+
+# ⭐ 如果这个插件帮你省了重复说明的功夫，点个 Star 吧！
+
+每次少写一遍 `AGENTS.md`、少重复一次「记住这个约束」，都是它存在的意义。  
+你的一个 Star，就是维护者继续打磨的最大动力。
+
+[![GitHub stars](https://img.shields.io/github/stars/masterwsws/dsh-memory-constraint?style=for-the-badge&logo=github&color=ffd700)](https://github.com/masterwsws/dsh-memory-constraint/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/masterwsws/dsh-memory-constraint?style=for-the-badge&logo=github&color=4c1)](https://github.com/masterwsws/dsh-memory-constraint/forks)
+[![GitHub issues](https://img.shields.io/github/issues/masterwsws/dsh-memory-constraint?style=for-the-badge&logo=github&color=blue)](https://github.com/masterwsws/dsh-memory-constraint/issues)
+[![npm version](https://img.shields.io/npm/v/dsh-memory-constraint?style=for-the-badge&logo=npm&color=red)](https://www.npmjs.com/package/dsh-memory-constraint)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+
+**[⭐ 在 GitHub 上点 Star](https://github.com/masterwsws/dsh-memory-constraint/stargazers)** · **[🐛 反馈问题](https://github.com/masterwsws/dsh-memory-constraint/issues)** · **[📦 npm](https://www.npmjs.com/package/dsh-memory-constraint)**
+
+</div>
+
 ---
 
 ![记忆约束面板](assets/panel-global.png)
@@ -105,3 +126,11 @@ node --test test/
 ## 许可证
 
 MIT
+
+---
+
+<div align="center">
+
+**⭐ 看到这里了？顺手点个 Star 不让这行字白写 → [GitHub Star](https://github.com/masterwsws/dsh-memory-constraint/stargazers)**
+
+</div>
